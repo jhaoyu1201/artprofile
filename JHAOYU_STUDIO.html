@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STUDIO DASHBOARD | JHAOYU YU</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700;900&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --accent: #9d4edd; --bg: #0a0a0c; --card: #141417; }
+    body { background-color: var(--bg); color: #e2e2e7; font-family: 'Noto Sans TC', sans-serif; overflow: hidden; }
+    .font-sync { font-family: 'Syncopate', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .glass-panel { background: rgba(20, 20, 23, 0.7); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.05); }
+    .sidebar-link.active { background: rgba(157, 78, 221, 0.1); border-right: 3px solid var(--accent); color: white; }
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-thumb { background: #2a2a2e; border-radius: 10px; }
+    .animate-flicker { animation: flicker 2s infinite; }
+    @keyframes flicker { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="./JHAOYU_STUDIO.tsx"></script>
+</body>
+</html>

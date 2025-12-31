@@ -1,0 +1,8 @@
+{
+  "name": "昭宇 JHAOYU YU - 個人作品集",
+  "description": "昭宇 JHAOYU YU 的個人藝術作品集網站。具備前衛潮流感的黑紫視覺風格，展示新生代繪師的獨特魅力。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
