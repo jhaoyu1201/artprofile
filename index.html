@@ -8,58 +8,20 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700;900&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --accent: #9d4edd;
-    }
-    body {
-      background-color: #050505;
-      color: #ffffff;
-      font-family: 'Noto Sans TC', sans-serif;
-      overflow-x: hidden;
-    }
+    :root { --accent: #9d4edd; }
+    body { background-color: #050505; color: #ffffff; font-family: 'Noto Sans TC', sans-serif; overflow-x: hidden; }
     .bg-dynamic::after {
-      content: "";
-      position: fixed;
-      inset: 0;
+      content: ""; position: fixed; inset: 0;
       background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
-      background-size: 100% 2px, 3px 100%;
-      pointer-events: none;
-      z-index: 50;
+      background-size: 100% 2px, 3px 100%; pointer-events: none; z-index: 50;
     }
     .noise::before {
-      content: "";
-      position: fixed;
-      top: 0; left: 0; width: 100vw; height: 100vh;
-      opacity: 0.08;
-      z-index: 9999;
-      pointer-events: none;
+      content: ""; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; opacity: 0.08; z-index: 9999; pointer-events: none;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
     }
-    @keyframes marquee {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-    .animate-marquee {
-      display: inline-flex;
-      animation: marquee 30s linear infinite;
-    }
     .font-sync { font-family: 'Syncopate', sans-serif; }
-    .text-gradient {
-      background: linear-gradient(135deg, #ffffff 30%, var(--accent) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .cursor-follower {
-      position: fixed;
-      width: 40px; height: 40px;
-      background: var(--accent);
-      border-radius: 50%;
-      opacity: 0.2;
-      filter: blur(25px);
-      pointer-events: none;
-      z-index: 10000;
-      transition: transform 0.15s ease-out;
-    }
+    .text-gradient { background: linear-gradient(135deg, #ffffff 30%, var(--accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .cursor-follower { position: fixed; width: 40px; height: 40px; background: var(--accent); border-radius: 50%; opacity: 0.2; filter: blur(25px); pointer-events: none; z-index: 10000; transition: transform 0.15s ease-out; }
   </style>
 <script type="importmap">
 {
@@ -72,7 +34,6 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/index.css">
 </head>
 <body class="noise bg-dynamic">
   <div id="cursor" class="cursor-follower"></div>
@@ -84,6 +45,5 @@
       cursor.style.transform = `translate(${e.clientX - 20}px, ${e.clientY - 20}px)`;
     });
   </script>
-<script type="module" src="/index.tsx"></script>
 </body>
 </html>
